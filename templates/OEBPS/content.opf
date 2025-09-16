@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="2.0" unique-identifier="BookId" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>Título</dc:title>
+    <dc:creator opf:file-as="Apellidos, Nombres" opf:role="aut">Nombres Apellidos</dc:creator>
+    <dc:language>es</dc:language>
+    <dc:contributor opf:file-as="Apellidos, Nombres" opf:role="trl">Nombres Apellidos</dc:contributor>
+    <dc:subject>Novela, Otros</dc:subject>
+    <dc:description>Sinopsis</dc:description>
+    <dc:date opf:event="publication">2018-04-23</dc:date>
+    <dc:publisher>ePubLibre</dc:publisher>
+    <dc:identifier opf:scheme="EPL">00000</dc:identifier>
+    <dc:identifier opf:scheme="revision">1.0</dc:identifier>
+    <meta name="calibre:series" content="Serie" />
+    <meta name="calibre:series_index" content="1" />
+    <meta name="Sigil version" content="0.9.10" />
+    <dc:date opf:event="modification">2018-09-21</dc:date>
+    <dc:identifier opf:scheme="UUID" id="BookId">urn:uuid:00000000-0000-0000-0000-000000000000</dc:identifier>
+    <meta name="cover" content="cover.jpg" />
+  </metadata>
+  <manifest>
+    <item id="Section0001.xhtml" href="Text/Section0001.xhtml" media-type="application/xhtml+xml"/>
+    <item id="TOC.xhtml" href="Text/TOC.xhtml" media-type="application/xhtml+xml"/>
+    <item id="asterisco3.png" href="Images/asterisco3.png" media-type="image/png"/>
+    <item id="autor.jpg" href="Images/autor.jpg" media-type="image/jpeg"/>
+    <item id="autor.xhtml" href="Text/autor.xhtml" media-type="application/xhtml+xml"/>
+    <item id="cubierta.xhtml" href="Text/cubierta.xhtml" media-type="application/xhtml+xml"/>
+    <item id="dedicatoria.xhtml" href="Text/dedicatoria.xhtml" media-type="application/xhtml+xml"/>
+    <item id="epl.css" href="Styles/epl.css" media-type="text/css"/>
+    <item id="info.xhtml" href="Text/info.xhtml" media-type="application/xhtml+xml"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="notas.xhtml" href="Text/notas.xhtml" media-type="application/xhtml+xml"/>
+    <item id="sgc-toc.css" href="Styles/sgc-toc.css" media-type="text/css"/>
+    <item id="sinopsis.xhtml" href="Text/sinopsis.xhtml" media-type="application/xhtml+xml"/>
+    <item id="style.css" href="Styles/style.css" media-type="text/css"/>
+    <item id="titulo.xhtml" href="Text/titulo.xhtml" media-type="application/xhtml+xml"/>
+    <item id="comilla1.png" href="Images/comilla1.png" media-type="image/png"/>
+    <item id="cover.jpg" href="Images/cover.jpg" media-type="image/jpeg"/>
+    <item id="fuente.png" href="Images/fuente.png" media-type="image/png"/>
+    <item id="EPL_logo.png" href="Images/EPL_logo.png" media-type="image/png"/>
+    <item id="ex_libris.png" href="Images/ex_libris.png" media-type="image/png"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cubierta.xhtml"/>
+    <itemref idref="sinopsis.xhtml"/>
+    <itemref idref="titulo.xhtml"/>
+    <itemref idref="info.xhtml"/>
+    <itemref idref="TOC.xhtml"/>
+    <itemref idref="dedicatoria.xhtml"/>
+    <itemref idref="Section0001.xhtml"/>
+    <itemref idref="autor.xhtml"/>
+    <itemref idref="notas.xhtml"/>
+  </spine>
+  <guide>
+    <reference type="cover" title="Portada" href="Text/cubierta.xhtml"/>
+    <reference type="text" title="Texto" href="Text/sinopsis.xhtml"/>
+    <reference type="title-page" title="Página de título" href="Text/titulo.xhtml"/>
+    <reference type="copyright-page" title="Créditos" href="Text/info.xhtml"/>
+    <reference type="dedication" title="Dedicatoria" href="Text/dedicatoria.xhtml"/>
+    <reference type="notes" title="Notas" href="Text/notas.xhtml"/>
+    <reference type="toc" title="Índice de contenido" href="Text/TOC.xhtml"/>
+  </guide>
+</package>

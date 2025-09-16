@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="3.0" unique-identifier="BookId" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <!--
+    The metadata element encapsulates Publication meta information.
+    The minimal required metadata that Publications must include consists of three elements from the Dublin Core Metadata Element Set [DCMES] 
+    - title, identifier and language - together with the modified property from DCMI Metadata Terms [DCTERMS]. 
+    -->
+    <dc:title>$title</dc:title>
+    <dc:creator opf:role="aut">$author</dc:creator>
+    <dc:publisher>$publisher</dc:publisher>
+    <dc:subject>$subjects</dc:subject>
+    <dc:description>$description</dc:description>
+    <dc:identifier opf:scheme="ISBN">$isbn</dc:identifier>
+    <dc:language>$language</dc:language>
+    <dc:date opf:event="publication">$publication_date</dc:date>
+    <dc:date opf:event="modification">$modification_date</dc:date>
+    <dc:identifier opf:scheme="UUID" id="BookId">$uuid</dc:identifier>
+    <meta name="Sigil version" content="$sigil" />
+    <!--meta name="cover" content="$cover" /-->
+    <meta property="rendition:layout">pre-paginated</meta>
+    <meta property="rendition:orientation">landscape</meta>
+    <meta property="rendition:spread">both</meta>
+  </metadata>
+  <manifest>
+    <!-- The manifest element provides an exhaustive list of the Publication Resources that constitute the EPUB Publication -->
+    <!--
+    <item id="sgc-nav.css" href="Styles/sgc-nav.css" media-type="text/css"/>
+    <item id="nav.xhtml.template_3_0" href="Text/nav.xhtml.template_3_0" media-type="application/xhtml+xml" properties="nav"/>
+    -->
+$manifest
+  </manifest>
+  <spine>
+    <!--The spine element defines the default reading order of the EPUB Publication content by defining an ordered list of manifest item references.-->
+$spine
+  </spine>
+</package>

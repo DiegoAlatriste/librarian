@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="3.0" unique-identifier="BookId" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <!--
+    The metadata element encapsulates Publication meta information.
+    The minimal required metadata that Publications must include consists of three elements from the Dublin Core Metadata Element Set [DCMES] 
+    - title, identifier and language - together with the modified property from DCMI Metadata Terms [DCTERMS]. 
+    -->
+    <dc:title>La verdad de la tribu</dc:title>
+    <dc:creator opf:role="aut">Ricardo Dudda</dc:creator>
+    <dc:publisher>DEBATE</dc:publisher>
+    <dc:subject>History</dc:subject>
+    <dc:description>Un recorrido histórico y social sobre la corrección política y sus enemigos. ¿Qué es exactamente la corrección política? En este libro Ricardo Dudda intenta comprender por qué la corrección política protagoniza innumerables debates, además de convertirse en la obsesión de los movimientos populistas. Para el autor, el concepto ampliamente manipulado se ha transformado en un arma de doble filo en las guerras culturales contemporáneas: no solo define una actitud sino también una forma de control de la opinión pública. Es, en definitiva, un fenómeno que tiene que ver con el civismo y el respeto a las minorías, pero que se alimenta de eufemismos y vacua retórica. Al reflexionar sobre la izquierda identitaria o políticamente correcta, incapaz de ofrecer un relato atractivo para los votantes desencantados, Dudda nos plantea una serie de preguntas difíciles de responder. ¿Es la corrección política una de las causas de la victoria de Trump o el Brexit? ¿Es la izquierda contemporánea, con su discurso sobre el cosmopolitismo y la diversidad, responsable del auge y triunfo de la ultraderecha en Occidente? Fresco y provocador, La verdad de la tribu nos ofrece un análisis que se postula como una defensa del cosmopolitismo, el pluralismo y la tolerancia, y de la Política como única herramienta para fomentar la convivencia.
+Fresco y provocador, La verdad de la tribu nos ofrece un análisis que se postula como una defensa del cosmopolitismo, el pluralismo y la tolerancia, y de la Política como única herramienta para fomentar la convivencia.</dc:description>
+    <dc:identifier opf:scheme="ISBN">9788499929330</dc:identifier>
+    <dc:language>es-ES</dc:language>
+    <dc:date opf:event="publication">2019-03-01</dc:date>
+    <dc:date opf:event="modification">2019-06-05</dc:date>
+    <dc:identifier opf:scheme="UUID" id="BookId">urn:uuid:94c521fe-87ac-11e9-b95a-b8ac6f0c4454</dc:identifier>
+    <meta name="Sigil version" content="0.9.10" />
+    <!--meta name="cover" content="$cover" /-->
+    <meta property="rendition:layout">pre-paginated</meta>
+    <meta property="rendition:orientation">landscape</meta>
+    <meta property="rendition:spread">both</meta>
+  </metadata>
+  <manifest>
+    <!-- The manifest element provides an exhaustive list of the Publication Resources that constitute the EPUB Publication -->
+    <!--
+    <item id="sgc-nav.css" href="Styles/sgc-nav.css" media-type="text/css"/>
+    <item id="nav.xhtml.template_3_0" href="Text/nav.xhtml.template_3_0" media-type="application/xhtml+xml" properties="nav"/>
+    -->
+    <item id="cover.xhtml" href="Text/cover.xhtml" media-type="application/xhtml+xml" />
+    <item id="portadilla.xhtml" href="Text/portadilla.xhtml" media-type="application/xhtml+xml" />
+    <item id="publirandom.xhtml" href="Text/publirandom.xhtml" media-type="application/xhtml+xml" />
+    <item id="cap-1.xhtml" href="Text/cap-1.xhtml" media-type="application/xhtml+xml" />
+    <item id="cap-2.xhtml" href="Text/cap-2.xhtml" media-type="application/xhtml+xml" />
+    <item id="cap-3.xhtml" href="Text/cap-3.xhtml" media-type="application/xhtml+xml" />
+    <item id="cap-4.xhtml" href="Text/cap-4.xhtml" media-type="application/xhtml+xml" />
+    <item id="cap-5.xhtml" href="Text/cap-5.xhtml" media-type="application/xhtml+xml" />
+    <item id="cap-6.xhtml" href="Text/cap-6.xhtml" media-type="application/xhtml+xml" />
+    <item id="cap-7.xhtml" href="Text/cap-7.xhtml" media-type="application/xhtml+xml" />
+    <item id="cap-8.xhtml" href="Text/cap-8.xhtml" media-type="application/xhtml+xml" />
+    <item id="cap-9.xhtml" href="Text/cap-9.xhtml" media-type="application/xhtml+xml" />
+    <item id="cap-10.xhtml" href="Text/cap-10.xhtml" media-type="application/xhtml+xml" />
+    <item id="cap-11.xhtml" href="Text/cap-11.xhtml" media-type="application/xhtml+xml" />
+    <item id="cap-12.xhtml" href="Text/cap-12.xhtml" media-type="application/xhtml+xml" />
+    <item id="cap-13.xhtml" href="Text/cap-13.xhtml" media-type="application/xhtml+xml" />
+    <item id="cap-14.xhtml" href="Text/cap-14.xhtml" media-type="application/xhtml+xml" />
+    <item id="cap-15.xhtml" href="Text/cap-15.xhtml" media-type="application/xhtml+xml" />
+    <item id="notas.xhtml" href="Text/notas.xhtml" media-type="application/xhtml+xml" />
+    <item id="sinopsis.xhtml" href="Text/sinopsis.xhtml" media-type="application/xhtml+xml" />
+    <item id="bio.xhtml" href="Text/bio.xhtml" media-type="application/xhtml+xml" />
+    <item id="copyright.xhtml" href="Text/copyright.xhtml" media-type="application/xhtml+xml" />
+    <item id="captacion.xhtml" href="Text/captacion.xhtml" media-type="application/xhtml+xml" />
+    <item id="content.xhtml" href="Text/content.xhtml" media-type="application/xhtml+xml" />
+    <item id="coverstyle.css" href="Styles/coverstyle.css" media-type="text/css" />
+    <item id="debate.css" href="Styles/debate.css" media-type="text/css" />
+    <item id="corporativa.css" href="Styles/corporativa.css" media-type="text/css" />
+    <item id="templatecubierta.css" href="Styles/templatecubierta.css" media-type="text/css" />
+    <item id="penguin.jpg" href="Images/penguin.jpg" media-type="image/jpeg" />
+    <item id="cover.jpg" href="Images/cover.jpg" media-type="image/jpeg" />
+    <item id="sello.jpg" href="Images/sello.jpg" media-type="image/jpeg" />
+    <item id="captacionEbooks.jpg" href="Images/captacionEbooks.jpg" media-type="image/jpeg" />
+    <item id="Image_001.jpg" href="Images/Image_001.jpg" media-type="image/jpeg" />
+    <item id="Image_002.jpg" href="Images/Image_002.jpg" media-type="image/jpeg" />
+    <item id="Image_003.jpg" href="Images/Image_003.jpg" media-type="image/jpeg" />
+    <item id="Image_004.jpg" href="Images/Image_004.jpg" media-type="image/jpeg" />
+    <item id="Image_005.jpg" href="Images/Image_005.jpg" media-type="image/jpeg" />
+    <item id="nav.xhtml" href="Text/nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+
+  </manifest>
+  <spine>
+    <!--The spine element defines the default reading order of the EPUB Publication content by defining an ordered list of manifest item references.-->
+    <itemref idref="cover.xhtml"/>
+    <itemref idref="portadilla.xhtml"/>
+    <itemref idref="publirandom.xhtml"/>
+    <itemref idref="cap-1.xhtml"/>
+    <itemref idref="cap-2.xhtml"/>
+    <itemref idref="cap-3.xhtml"/>
+    <itemref idref="cap-4.xhtml"/>
+    <itemref idref="cap-5.xhtml"/>
+    <itemref idref="cap-6.xhtml"/>
+    <itemref idref="cap-7.xhtml"/>
+    <itemref idref="cap-8.xhtml"/>
+    <itemref idref="cap-9.xhtml"/>
+    <itemref idref="cap-10.xhtml"/>
+    <itemref idref="cap-11.xhtml"/>
+    <itemref idref="cap-12.xhtml"/>
+    <itemref idref="cap-13.xhtml"/>
+    <itemref idref="cap-14.xhtml"/>
+    <itemref idref="cap-15.xhtml"/>
+    <itemref idref="notas.xhtml"/>
+    <itemref idref="sinopsis.xhtml"/>
+    <itemref idref="bio.xhtml"/>
+    <itemref idref="copyright.xhtml"/>
+    <itemref idref="captacion.xhtml"/>
+    <itemref idref="content.xhtml"/>
+    <itemref idref="nav.xhtml"/>
+
+  </spine>
+</package>
